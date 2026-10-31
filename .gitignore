@@ -1,0 +1,11 @@
+*.zip
+*.tar.gz
+DataSet/
+dataset_split/
+__pycache__/
+*.pyc
+.idea/
+temp/
+*.log
+config.bat
+node_modules
