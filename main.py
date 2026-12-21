@@ -300,6 +300,4 @@ app.mount("/", StaticFiles(directory=static_path, html=True), name="static")
 
 if __name__ == "__main__":
     import uvicorn
-import utils.transport
-import utils.session
     uvicorn.run("main:app", host="127.0.0.1", port=8080, reload=True)
